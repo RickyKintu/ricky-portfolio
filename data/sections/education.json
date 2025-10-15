@@ -1,0 +1,67 @@
+{
+  "locales": {
+    "en": {
+      "title": "<span class='text-primary'>Educational</span> Background",
+      "description": "An insight into my academic journey and achievements."
+    },
+    "sv": {
+      "title": "<span class='text-primary'>Utbildning</span>",
+      "description": "En inblick i min akademiska resa och mina prestationer."
+    }
+  },
+
+  "items": [
+    {
+      "id": "edu_highschool",
+      "place": "@link{places.highschool}",
+      "period": ["2013/01", "2017/07"],
+
+      "locales": {
+        "en": {
+          "title": "IT-Gymnasiet Södertörn",
+          "description": "Studied the Technology Program with a focus on Information and Media Technology. Gained a broad understanding of digital media and developed skills in creating intuitive and user-friendly digital solutions."
+        },
+        "sv": {
+          "title": "IT-Gymnasiet Södertörn",
+          "description": "Studerade Teknikprogrammet med inriktning informations- och medieteknik. Fick en bred förståelse för digitala medier, samt utvecklade färdigheter i att skapa intuitiva och användarvänliga digitala lösningar."
+        }
+      }
+    },
+
+    {
+      "id": "edu_university",
+      "place": "@link{places.university}",
+      "period": ["2017/08", "2018/05"],
+
+      "locales": {
+        "en": {
+          "title": "Dalarna University",
+          "description": "Studied courses including Communication and Group Dynamics in System Development Projects, Introduction to Java Programming, Internet and WWW, Web Application Design, and Java - Graphical User Interfaces with Swing."
+        },
+
+        "sv": {
+          "title": "Högskolan Dalarna",
+          "description": "Studerade kurserna Kommunikation och gruppdynamik i systemutvecklingsprojekt, Introduktion till Javaprogrammering, Internet och WWW, Design av webbapplikationer samt Java - Grafiska användargränssnitt med Swing."
+        }
+      }
+    },
+
+    {
+      "id": "edu_university2",
+      "place": "@link{places.university2}",
+      "period": ["2025/08", "now"],
+
+      "locales": {
+        "en": {
+          "title": "Medieinstitutet",
+          "description": "Currently studying Web Development with a focus on E-commerce. I already have strong experience and skills in the field, but decided to get a formal education to make it easier to find a job and strengthen my CV."
+        },
+
+        "sv": {
+          "title": "Medieinstitutet",
+          "description": "Studerar för närvarande webbutveckling med inriktning på e-handel. Jag har redan stark erfarenhet och färdigheter inom området, men beslutade att skaffa en formell utbildning för att underlätta jobbsökandet och stärka mitt CV."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "adobe": {
+    "logoUrl": "images/places/logo-adobe.png",
+    "faIcon": "fa fa-house-laptop",
+    "locales": {
+      "en": { "name": "Adobe Inc." }
+    }
+  },
+
+  "apple": {
+    "logoUrl": "images/places/logo-apple.png",
+    "faIcon": "fab fa-apple",
+    "locales": {
+      "en": { "name": "Apple Inc." }
+    }
+  },
+
+  "coursera": {
+    "logoUrl": "images/places/logo-coursera.png",
+    "faIcon": "fa fa-house-laptop",
+    "locales": {
+      "en": { "name": "Coursera" }
+    }
+  },
+
+  "forbes": {
+    "logoUrl": null,
+    "faIcon": "fa-solid fa-newspaper",
+    "locales": {
+      "en": { "name": "Forbes" }
+    }
+  },
+
+  "google": {
+    "logoUrl": null,
+    "faIcon": "fab fa-google",
+    "locales": {
+      "en": { "name": "Google" }
+    }
+  },
+
+  "university2": {
+    "logoUrl": "images/places/medieinstitutet.png",
+    "faIcon": "fas fa-university",
+    "locales": {
+      "en": { "name": "Medieinstitutet (HVE)" },
+      "sv": { "name": "Medieinstitutet (YH)" }
+    }
+  },
+
+  "university": {
+    "logoUrl": "images/places/logo-university.png",
+    "faIcon": "fas fa-university",
+    "locales": {
+      "en": { "name": "Unknown" },
+      "sv": { "name": "Okänt" }
+    }
+  },
+
+  "highschool": {
+    "logoUrl": "images/places/logo-itg.png",
+    "faIcon": "fa fa-house-laptop",
+    "locales": {
+      "en": { "name": "IT-Gymnasiet Södertörn" },
+      "sv": { "name": "IT-Gymnasiet Södertörn" }
+    }
+  },
+
+  "uxStudio": {
+    "logoUrl": "images/places/logo-ux-studio.png",
+    "faIcon": "fas fa-paint-brush",
+    "locales": {
+      "en": { "name": "UX Masters Studio" }
+    }
+  },
+
+  "lidl": {
+    "logoUrl": "images/places/logo-lidl.png",
+    "faIcon": "fas fa-store",
+    "locales": {
+      "en": { "name": "Lidl" },
+      "sv": { "name": "Lidl" }
+    }
+  },
+
+  "mobello": {
+    "logoUrl": "images/places/logo-mobello.png",
+    "faIcon": "fas fa-tools",
+    "locales": {
+      "en": { "name": "Mobello AB" },
+      "sv": { "name": "Mobello AB" }
+    }
+  },
+
+  "awave": {
+    "logoUrl": "images/places/logo-awave.png",
+    "faIcon": "fas fa-code",
+    "locales": {
+      "en": { "name": "Awave AB" },
+      "sv": { "name": "Awave AB" }
+    }
+  },
+
+  "snabbgross": {
+    "logoUrl": "images/places/logo-snabbgross.png",
+    "faIcon": "fas fa-warehouse",
+    "locales": {
+      "en": { "name": "Snabbgross Årsta" },
+      "sv": { "name": "Snabbgross Årsta" }
+    }
+  },
+
+  "presto": {
+    "logoUrl": null,
+    "faIcon": "fas fa-truck",
+    "locales": {
+      "en": { "name": "Presto AB" },
+      "sv": { "name": "Presto AB" }
+    }
+  }
+}

@@ -1,0 +1,521 @@
+{
+  "locales": {
+    "en": {
+      "title": "<span class='text-primary'>Skill</span> Portfolio",
+      "description": "A showcase of the variety of skills I've honed and mastered:"
+    },
+    "sv": {
+      "title": "<span class='text-primary'>Färdighets</span>portfölj",
+      "description": "En presentation av de många färdigheter jag har utvecklat och förfinat:"
+    }
+  },
+  "subcategories": [
+    {
+      "id": "abilities",
+      "type": "grid",
+      "progress": null,
+      "faIcon": "fa-solid fa-square",
+      "locales": {
+        "en": { "title": "Abilities" },
+        "sv": { "title": "Färdigheter" }
+      }
+    },
+    {
+      "id": "programming",
+      "type": "grid",
+      "progress": "number",
+      "faIcon": "fa fa-code",
+      "locales": {
+        "en": { "title": "Software Development" },
+        "sv": { "title": "Programmering" }
+      }
+    },
+    {
+      "id": "languages",
+      "type": "list",
+      "progress": {
+        "0": "beginner",
+        "20": "rookie",
+        "40": "intermediate",
+        "60": "advanced",
+        "80": "fluent",
+        "100": "native"
+      },
+      "faIcon": "fa fa-language",
+      "locales": {
+        "en": { "title": "Language Mastery" },
+        "sv": { "title": "Språkkunskaper" }
+      }
+    },
+    {
+      "id": "extra",
+      "type": "grid",
+      "progress": null,
+      "faIcon": "fa fa-marker",
+      "locales": {
+        "en": { "title": "Additional Skills" },
+        "sv": { "title": "Extra Färdigheter" }
+      }
+    }
+  ],
+  "items": {
+    "abilities": [
+      {
+        "imageIconUrl": null,
+        "faIcon": "fas fa-mobile-alt",
+        "value": null,
+        "locales": {
+          "en": {
+            "title": "Adaptive Layouts",
+            "description": "Expert at designing flexible layouts that adjust seamlessly to different devices for superior usability."
+          },
+          "sv": {
+            "title": "Responsiva Layouter",
+            "description": "Erfaren på att skapa flexibla layouter som anpassar sig smidigt till olika enheter för optimal användarupplevelse."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": "fas fa-paint-roller",
+        "value": null,
+        "locales": {
+          "en": {
+            "title": "Front-End Development",
+            "description": "Adept at developing striking designs by integrating color, typography, composition, and balance for effective communication, with deep expertise in frontend technologies such as HTML5, CSS3, Sass/Less, JavaScript, TypeScript, Vue 3, and React."
+          },
+          "sv": {
+            "title": "Front-End Utveckling",
+            "description": "Skicklig på att skapa slående design genom att kombinera färg, typografi, komposition och balans för effektiv kommunikation, med gedigen erfarenhet av frontend-teknologier som HTML5, CSS3, Sass/Less, JavaScript, TypeScript, Vue 3 och React."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": "fas fa-database",
+        "value": null,
+        "locales": {
+          "en": {
+            "title": "Databases (MySQL, PostgreSQL)",
+            "description": "Experienced in designing and working with relational databases such as MySQL and PostgreSQL."
+          },
+          "sv": {
+            "title": "Databaser (MySQL, PostgreSQL)",
+            "description": "Erfarenhet av att designa och arbeta med relationsdatabaser som MySQL och PostgreSQL."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": "fas fa-check-double",
+        "value": null,
+        "locales": {
+          "en": {
+            "title": "User Testing",
+            "description": "Improving user experience through thorough and systematic usability evaluations."
+          },
+          "sv": {
+            "title": "Användartestning",
+            "description": "Förbättrar användarupplevelsen genom noggranna och systematiska tester av användbarheten."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": "fas fa-server",
+        "value": null,
+        "locales": {
+          "en": {
+            "title": "Backend Development",
+            "description": "Expert in backend development with PHP, Node.js, and Python, building robust REST APIs, integrating databases, and optimizing performance and security."
+          },
+          "sv": {
+            "title": "Backend-utveckling",
+            "description": "Expert på backend-utveckling med PHP, Node.js och Python – bygger robusta REST API:er, integrerar databaser och optimerar prestanda och säkerhet."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": "fas fa-laptop-code",
+        "value": null,
+        "locales": {
+          "en": {
+            "title": "Prototype Development",
+            "description": "Experienced in converting ideas into interactive prototypes to facilitate testing and iterative improvement. Additionally, proficient in backend development using PHP, Python, and Laravel."
+          },
+          "sv": {
+            "title": "Prototypframtagning",
+            "description": "Erfaren på att omvandla idéer till interaktiva prototyper för testning och förbättring."
+          }
+        }
+      }
+    ],
+    "programming": [
+      {
+        "imageIconUrl": null,
+        "faIcon": "fab fa-html5",
+        "value": 95,
+        "locales": {
+          "en": {
+            "title": "HTML5",
+            "description": "5 years of hands-on experience."
+          },
+          "sv": {
+            "title": "HTML5",
+            "description": "5 års praktisk erfarenhet."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": "fab fa-css3-alt",
+        "value": 90,
+        "locales": {
+          "en": {
+            "title": "CSS3",
+            "description": "3 years of practical experience."
+          },
+          "sv": {
+            "title": "CSS3",
+            "description": "3 års praktisk erfarenhet."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": "fab fa-sass",
+        "value": 65,
+        "locales": {
+          "en": {
+            "title": "Sass/Less",
+            "description": "2 years of professional experience."
+          },
+          "sv": {
+            "title": "Sass/Less",
+            "description": "2 års professionell erfarenhet."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": "fab fa-js-square",
+        "value": 85,
+        "locales": {
+          "en": {
+            "title": "JavaScript",
+            "description": "3 years of experience in development."
+          },
+          "sv": {
+            "title": "JavaScript",
+            "description": "3 års utvecklingserfarenhet."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": "fab fa-vuejs",
+        "value": 100,
+        "locales": {
+          "en": {
+            "title": "Vue 3",
+            "description": "2 years of practical development experience."
+          },
+          "sv": {
+            "title": "Vue 3",
+            "description": "2 års praktisk utvecklingserfarenhet."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": "fab fa-react",
+        "value": 75,
+        "locales": {
+          "en": {
+            "title": "React",
+            "description": "Completed a Nanodegree in React development (Udacity) with 1 year of hands-on experience."
+          },
+          "sv": {
+            "title": "React",
+            "description": "Avslutat ett Nanodegree i React-utveckling (Udacity) med 1 års praktisk erfarenhet."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": "fab fa-php",
+        "value": 90,
+        "locales": {
+          "en": {
+            "title": "PHP",
+            "description": "Experienced in modern PHP (8.x) and Laravel for robust backend systems."
+          },
+          "sv": {
+            "title": "PHP",
+            "description": "Erfaren inom modern PHP (8.x) och Laravel för robusta backend-system."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": "fas fa-database",
+        "value": 90,
+        "locales": {
+          "en": {
+            "title": "MySQL",
+            "description": "Schema design, indexing, query optimization, and full-text search."
+          },
+          "sv": {
+            "title": "MySQL",
+            "description": "Schemaläggning, indexering, frågeoptimering och fulltextsökning."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": "fab fa-python",
+        "value": 95,
+        "locales": {
+          "en": {
+            "title": "Python",
+            "description": "APIs, data processing, automation, and backend services."
+          },
+          "sv": {
+            "title": "Python",
+            "description": "API:er, databehandling, automatisering och backend-tjänster."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": "fab fa-node-js",
+        "value": 90,
+        "locales": {
+          "en": {
+            "title": "Node.js",
+            "description": "Building REST APIs, real-time services, and integrations with Express/Nest."
+          },
+          "sv": {
+            "title": "Node.js",
+            "description": "Bygger REST API:er, realtids­tjänster och integrationer med Express/Nest."
+          }
+        }
+      }
+    ],
+    "languages": [
+      {
+        "imageIconUrl": "images/flags/en.png",
+        "faIcon": null,
+        "value": 80,
+        "locales": {
+          "en": {
+            "title": "English",
+            "description": "Fluent in spoken and written English for professional communication."
+          },
+          "sv": {
+            "title": "Engelska",
+            "description": "Flytande i tal och skrift för professionell kommunikation."
+          }
+        }
+      },
+      {
+        "imageIconUrl": "images/flags/sv.png",
+        "faIcon": null,
+        "value": 100,
+        "locales": {
+          "en": {
+            "title": "Swedish",
+            "description": "Native language with exceptional communication and writing proficiency."
+          },
+          "sv": {
+            "title": "Svenska",
+            "description": "Modersmål med utmärkta kommunikations- och skrivfärdigheter."
+          }
+        }
+      }
+    ],
+    "extra": [
+      {
+        "imageIconUrl": null,
+        "faIcon": null,
+        "value": null,
+        "locales": {
+          "en": {
+            "title": "UI Design",
+            "description": "Capable of crafting intuitive and attractive user interfaces that promote smooth interactions."
+          },
+          "sv": {
+            "title": "UI-design",
+            "description": "Kapabel att skapa intuitiva och attraktiva användargränssnitt som möjliggör smidiga interaktioner."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": null,
+        "value": null,
+        "locales": {
+          "en": {
+            "title": "Modern Frontend Stack",
+            "description": "Next.js 14 (App Router), TypeScript, Tailwind CSS, Framer Motion, TanStack Query, Zustand."
+          },
+          "sv": {
+            "title": "Modern frontend-stack",
+            "description": "Next.js 14 (App Router), TypeScript, Tailwind CSS, Framer Motion, TanStack Query, Zustand."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": null,
+        "value": null,
+        "locales": {
+          "en": {
+            "title": "Mobile & Cross‑Platform",
+            "description": "React Native with Expo for performant iOS and Android apps."
+          },
+          "sv": {
+            "title": "Mobil & cross‑platform",
+            "description": "React Native med Expo för högpresterande iOS- och Android-appar."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": null,
+        "value": null,
+        "locales": {
+          "en": {
+            "title": "Laravel 11 & Ecosystem",
+            "description": "PHP 8.2, Laravel Sanctum for API auth, Redis caching, and optimized MySQL."
+          },
+          "sv": {
+            "title": "Laravel 11 & ekosystem",
+            "description": "PHP 8.2, Laravel Sanctum för API‑autentisering, Redis‑cache och optimerad MySQL."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": null,
+        "value": null,
+        "locales": {
+          "en": {
+            "title": "Search & Messaging",
+            "description": "Elasticsearch for advanced search and Pusher for real‑time updates."
+          },
+          "sv": {
+            "title": "Sök & meddelanden",
+            "description": "Elasticsearch för avancerad sökning och Pusher för realtidsuppdateringar."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": null,
+        "value": null,
+        "locales": {
+          "en": {
+            "title": "Integrations & Cloud",
+            "description": "Awin, Commission Junction, Google APIs, and AWS S3 for storage/CDN."
+          },
+          "sv": {
+            "title": "Integrationer & moln",
+            "description": "Awin, Commission Junction, Google API:er och AWS S3 för lagring/CDN."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": null,
+        "value": null,
+        "locales": {
+          "en": {
+            "title": "Dev Tools",
+            "description": "TypeScript, Jest, ESLint, Git, and Docker for quality, collaboration, and deployment."
+          },
+          "sv": {
+            "title": "Utvecklingsverktyg",
+            "description": "TypeScript, Jest, ESLint, Git och Docker för kvalitet, samarbete och driftsättning."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": null,
+        "value": null,
+        "locales": {
+          "en": {
+            "title": "Front-End Development",
+            "description": "Skilled in coding with technologies like VueJS, React, Swift, AngularJS, and TypeScript."
+          },
+          "sv": {
+            "title": "Front-End-utveckling",
+            "description": "Duktig på att programmera med teknologier som VueJS, React, Swift, AngularJS och TypeScript."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": null,
+        "value": null,
+        "locales": {
+          "en": {
+            "title": "Data Visualization",
+            "description": "Expert in converting complex data into clear and understandable visuals."
+          },
+          "sv": {
+            "title": "Datavisualisering",
+            "description": "Erfaren på att omvandla komplex data till tydliga och lättförståeliga visualiseringar."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": null,
+        "value": null,
+        "locales": {
+          "en": {
+            "title": "Inclusive Design",
+            "description": "Proficient in developing digital experiences that are accessible to everyone."
+          },
+          "sv": {
+            "title": "Tillgänglighetsdesign",
+            "description": "Skicklig på att utveckla digitala upplevelser som är tillgängliga för alla."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": null,
+        "value": null,
+        "locales": {
+          "en": {
+            "title": "User-Focused Data Analysis",
+            "description": "Expert in analyzing data with an emphasis on user needs, supporting data-driven decision-making."
+          },
+          "sv": {
+            "title": "Användarcentrerad dataanalys",
+            "description": "Erfaren på att analysera data med fokus på användarbehov, vilket stödjer datadrivna beslut."
+          }
+        }
+      },
+      {
+        "imageIconUrl": null,
+        "faIcon": null,
+        "value": null,
+        "locales": {
+          "en": {
+            "title": "Mobile UX",
+            "description": "Skilled in designing user-centric mobile experiences that ensure smooth and intuitive interactions."
+          },
+          "sv": {
+            "title": "Mobil UX",
+            "description": "Duktig på att designa användarcentrerade mobila upplevelser som garanterar smidiga och intuitiva interaktioner."
+          }
+        }
+      }
+    ]
+  }
+}

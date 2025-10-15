@@ -52,8 +52,8 @@
     "logoUrl": "images/places/logo-university.png",
     "faIcon": "fas fa-university",
     "locales": {
-      "en": { "name": "Unknown" },
-      "sv": { "name": "Okänt" }
+      "en": { "name": "Dalarna University" },
+      "sv": { "name": "Högskolan Dalarna" }
     }
   },
 
@@ -116,6 +116,15 @@
     "locales": {
       "en": { "name": "Presto AB" },
       "sv": { "name": "Presto AB" }
+    }
+  },
+
+  "unknown": {
+    "logoUrl": null,
+    "faIcon": "fa-regular fa-circle-question",
+    "locales": {
+      "en": { "name": "Unknown" },
+      "sv": { "name": "Okänt" }
     }
   }
 }

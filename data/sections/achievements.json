@@ -2,11 +2,11 @@
   "locales": {
     "en": {
       "title": "Career <span class='text-primary'>Achievements</span>",
-      "description": "My journey as a UX designer has been marked by unwavering dedication to learning and skill enhancement, along with enthusiastic participation in design events. As a result, I have collected a list of notable awards and certifications:"
+      "description": "My certifications and awards."
     },
     "sv": {
       "title": "Karriär<span class='text-primary'>prestationer</span>",
-      "description": "Min resa har präglats av lärande och utveckling. Här finns mina utmärkelser och certifikat:"
+      "description": "Mina certifikat och utmärkelser."
     },
 
     "es": {
@@ -62,7 +62,7 @@
     "awards": [
       {
         "id": "awards_placeholder",
-        "place": "@link{places.university}",
+        "place": "@link{places.unknown}",
         "date": "2025/01",
         "href": null,
         "locales": {

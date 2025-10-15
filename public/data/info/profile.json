@@ -1,0 +1,74 @@
+{
+  "name": "Ricky Kintu",
+  "profilePictureUrl": "images/pictures/avatar.png",
+
+  "locales": {
+    "en": {
+      "credits": "Developed by <strong><a class='light' href='https://github.com/RickyKintu'>Ricky Kintu</a></strong>",
+      "role": "Fullstack Developer"
+    },
+
+    "sv": {
+      "credits": "Utvecklad av <strong><a class='light' href='https://github.com/RickyKintu'>Ricky Kintu</a></strong>",
+      "role": "Fullstack Utvecklare"
+    }
+  },
+
+  "contact": {
+    "address": {
+      "id": "address",
+      "value": "Pålsbodagränd 19, 124 75 Bandhagen",
+      "valueShort": "Bandhagen, Stockholm",
+      "faIcon": "fa-solid fa-city",
+      "href": null
+    },
+
+    "email": {
+      "id": "email",
+      "value": "ricky.kintu@gmail.com",
+      "valueShort": "ricky.kintu@gmail.com",
+      "faIcon": "fa-solid fa-envelope",
+      "href": "mailto:ricky.kintu@gmail.com"
+    },
+
+    "facebook": {
+      "id": "facebook",
+      "value": "Ricky Kintu",
+      "valueShort": "R. Kintu",
+      "faIcon": "fa-brands fa-facebook",
+      "href": "https://www.facebook.com/profile.php?id=100070411637119"
+    },
+
+    "github": {
+      "id": "github",
+      "value": "@RickyKintu",
+      "valueShort": "@RickyKintu",
+      "faIcon": "fa-brands fa-github",
+      "href": "https://github.com/RickyKintu/"
+    },
+
+    "instagram": {
+      "id": "instagram",
+      "value": "@rkswosh",
+      "valueShort": "@rkswosh",
+      "faIcon": "fa-brands fa-instagram",
+      "href": "https://www.instagram.com/rkswosh/"
+    },
+
+    "linkedin": {
+      "id": "linkedin",
+      "value": "@RickyKintu",
+      "valueShort": "@RickyKintu",
+      "faIcon": "fa-brands fa-linkedin",
+      "href": "https://www.linkedin.com/in/ricky-k-03980094/"
+    },
+
+    "phone": {
+      "id": "phone",
+      "value": "+46 76-918 57 82",
+      "valueShort": "(076) 918 57 82",
+      "faIcon": "fa-solid fa-phone",
+      "href": "tel:+46769185782"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "locales": {
+    "en": {
+      "welcome": "Welcome to my <span class='text-primary'>Portfolio!</span>",
+      "welcomeShort": "Welcome!",
+      "bio": "A self-taught and educated Full-stack developer since the age of 12, I specialize in building intuitive and powerful digital experiences. Passionate about solving complex problems, I turn ideas into seamless, high-performance applications. Let’s create something amazing together!"
+    },
+    "sv": {
+      "welcome": "Välkommen till min <span class='text-primary'>Portfölj!</span>",
+      "welcomeShort": "Välkommen!",
+      "bio": "Som självlärd och utbildad Fullstack utvecklare sedan 12 års ålder specialiserar jag mig på att skapa intuitiva och kraftfulla digitala upplevelser. Jag brinner för att lösa komplexa problem och omvandlar idéer till sömlösa, högpresterande applikationer. Låt oss skapa något fantastiskt tillsammans!"
+    }
+  },
+
+  "items": {
+    "socialCircles": [
+      "@link{profile.contact.instagram}",
+      "@link{profile.contact.facebook}",
+      "@link{profile.contact.linkedin}",
+      "@link{profile.contact.github}"
+    ],
+
+    "contactListItems": [
+      "@link{profile.contact.address}",
+      "@link{profile.contact.email}",
+      "@link{profile.contact.phone}"
+    ]
+  }
+}

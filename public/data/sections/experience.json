@@ -1,0 +1,98 @@
+{
+  "locales": {
+    "en": {
+      "title": "<span class='text-primary'>Professional</span> Experience",
+      "description": "A look into my work experience and career journey."
+    },
+    "sv": {
+      "title": "<span class='text-primary'>Arbetslivs</span>erfarenhet",
+      "description": "En inblick i min arbetslivserfarenhet och karriärresa."
+    },
+
+    "es": {
+      "title": "<span class='text-primary'>Experiencia</span> Profesional",
+      "description": "Un vistazo a mi experiencia laboral y trayectoria profesional."
+    },
+
+    "fr": {
+      "title": "Expérience <span class='text-primary'>Professionnelle</span>",
+      "description": "Un aperçu de mon expérience professionnelle et de mon parcours de carrière."
+    },
+
+    "zh": {
+      "title": "<span class='text-primary'>专业</span> 经验",
+      "description": "了解我的工作经验和职业之旅。"
+    }
+  },
+
+  "items": [
+    {
+      "id": "exp_lidl",
+      "place": "@link{places.lidl}",
+      "period": ["2018/01", "2024/12"],
+      "locales": {
+        "sv": {
+          "title": "Butiksbiträde",
+          "description": "Arbetat som timanställd, tillsvidareanställd och behovsanställd i både Borlänge och Stockholm.",
+          "tags": ["Kundservice", "Butiksarbete", "Varuhantering"]
+        },
+        "en": {
+          "title": "Store Assistant",
+          "description": "Worked hourly, permanent, and on-call across stores in Borlänge and Stockholm.",
+          "tags": ["Customer Service", "Retail", "Stock Handling"]
+        }
+      }
+    },
+    {
+      "id": "exp_mobello",
+      "place": "@link{places.mobello}",
+      "period": ["2020/01", "2022/12"],
+      "locales": {
+        "sv": {
+          "title": "Mobilreparatör",
+          "description": "Reparerade telefoner och sålde tillbehör i butiker i Nacka, Mall of Scandinavia, Åhléns, Skärholmen och Täby.",
+          "tags": ["Mobilreparation", "Försäljning", "Kundservice"]
+        },
+        "en": {
+          "title": "Mobile Technician",
+          "description": "Repaired phones and sold accessories across locations in Nacka, Mall of Scandinavia, Åhléns, Skärholmen, and Täby.",
+          "tags": ["Device Repair", "Sales", "Customer Service"]
+        }
+      }
+    },
+    {
+      "id": "exp_awave",
+      "place": "@link{places.awave}",
+      "period": ["2020/01", "2020/06"],
+      "locales": {
+        "sv": {
+          "title": "Praktikant",
+          "description": "6 månaders praktik som WordPress‑utvecklare; arbetade med färdiga projekt och anpassade hemsidor med SASS och React. Verktyg: Redmine, GitLab.",
+          "tags": ["WordPress", "SASS", "React", "Redmine", "GitLab"]
+        },
+        "en": {
+          "title": "Intern",
+          "description": "6‑month internship as a WordPress developer; customized sites and contributed to existing projects using SASS and React. Tools: Redmine, GitLab.",
+          "tags": ["WordPress", "SASS", "React", "Redmine", "GitLab"]
+        }
+      }
+    },
+    {
+      "id": "exp_snabbgross",
+      "place": "@link{places.snabbgross}",
+      "period": ["2024/01", "now"],
+      "locales": {
+        "sv": {
+          "title": "Butiksmedarbetare (Deltid)",
+          "description": "Deltid på kolonialavdelningen – lastar och fyller på varor med truck.",
+          "tags": ["Truck", "Varupåfyllnad", "Kolonial"]
+        },
+        "en": {
+          "title": "Store Assistant (Part‑time)",
+          "description": "Part‑time on the dry goods department – loading and restocking goods with a forklift.",
+          "tags": ["Forklift", "Restocking", "Retail"]
+        }
+      }
+    }
+  ]
+}

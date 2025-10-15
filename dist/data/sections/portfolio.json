@@ -1,0 +1,129 @@
+{
+  "locales": {
+    "en": {
+      "title": "My <span class='text-primary'>Portfolio</span>",
+      "description": "Explore a selection of my recent projects and creative works."
+    },
+    "sv": {
+      "title": "Min <span class='text-primary'>Portfölj</span>",
+      "description": "Utforska ett urval av mina senaste projekt och kreativa arbeten. Fler finns på <a class='light' href='https://github.com/RickyKintu' target='_blank' rel='noopener noreferrer'>GitHub</a>."
+    },
+    "es": {
+      "title": "Mi <span class='text-primary'>Portafolio</span>",
+      "description": "Explora una selección de mis proyectos recientes y trabajos creativos."
+    },
+    "fr": {
+      "title": "Mon <span class='text-primary'>Portfolio</span>",
+      "description": "Découvrez une sélection de mes projets récents et œuvres créatives."
+    },
+    "zh": {
+      "title": "我的<span class='text-primary'>作品集</span>",
+      "description": "浏览我最近的一些项目和创意作品。"
+    }
+  },
+
+  "subcategories": [
+    {
+      "id": "productivity",
+      "locales": {
+        "en": { "title": "Productivity" },
+        "sv": { "title": "Produktivitet" },
+        "es": { "title": "Productividad" },
+        "fr": { "title": "Productivité" },
+        "zh": { "title": "生产力" }
+      }
+    },
+    {
+      "id": "utilities",
+      "locales": {
+        "en": { "title": "Utilities" },
+        "sv": { "title": "Verktyg" },
+        "es": { "title": "Utilidades" },
+        "fr": { "title": "Utilitaires" },
+        "zh": { "title": "工具" }
+      }
+    },
+    {
+      "id": "social",
+      "locales": {
+        "en": { "title": "Social" },
+        "sv": { "title": "Socialt" },
+        "es": { "title": "Social" },
+        "fr": { "title": "Social" },
+        "zh": { "title": "社交" }
+      }
+    }
+  ],
+
+  "items": {
+    "productivity": [
+      {
+        "id": "dripndrop",
+        "title": "DripNDrop",
+        "logoUrl": "images/portfolio/dripndrop-logo.png",
+        "links": [
+          {
+            "faIcon": "fa-brands fa-apple",
+            "href": "https://apps.apple.com/se/app/dripndrop/id6752811982",
+            "id": "App Store"
+          },
+          {
+            "faIcon": "fas fa-laptop",
+            "href": "https://dripndrop.se",
+            "id": "Website"
+          }
+        ],
+        "locales": {
+          "en": {
+            "description": "<b>DripNDrop</b> is a revolutionary fashion social platform that combines social media, e-commerce, and affiliate marketing into a unified ecosystem. Built with Next.js 14, React Native, Laravel 11, and MySQL, the platform enables users to share fashion outfits, discover new styles, and monetize their content through sophisticated affiliate tracking systems. Features include Cinema Mode for immersive outfit viewing, real-time notifications, advanced search optimization (95% query improvement), and comprehensive analytics dashboards. Successfully handling 243,280+ products with 85% memory reduction through strategic optimization. Collaborations include Nike Sweden, JD Sports Sweden, Boohoo Sweden, and Lyle & Scott Europe.",
+            "tags": [
+              "Next.js",
+              "React Native",
+              "Laravel",
+              "PHP",
+              "MySQL",
+              "TypeScript",
+              "Tailwind CSS",
+              "Expo",
+              "Redis",
+              "AWS S3",
+              "Awin API",
+              "Commission Junction",
+              "Full-Stack",
+              "Mobile App",
+              "E-commerce",
+              "Affiliate Marketing",
+              "Social Platform"
+            ]
+          },
+          "sv": {
+            "description": "<b>DripNDrop</b> är en banbrytande modeplattform som förenar sociala medier, e‑handel och affiliate‑marknadsföring i ett och samma ekosystem. Byggd med Next.js 14, React Native, Laravel 11 och MySQL gör plattformen det möjligt att dela outfits, upptäcka nya stilar och tjäna pengar via avancerad spårning av affiliate‑intäkter. Samarbeten inkluderar Nike Sweden, JD Sports Sweden, Boohoo Sweden och Lyle & Scott Europe.",
+            "tags": [
+              "Next.js",
+              "React Native",
+              "Laravel",
+              "PHP",
+              "MySQL",
+              "TypeScript",
+              "Tailwind CSS",
+              "Expo",
+              "Redis",
+              "AWS S3",
+              "Awin API",
+              "Commission Junction",
+              "Full-Stack",
+              "Mobilapp",
+              "E‑handel",
+              "Affiliate‑marknadsföring",
+              "Social plattform"
+            ]
+          }
+        }
+      }
+    ],
+
+    "utilities": [],
+
+    "social": []
+  }
+}

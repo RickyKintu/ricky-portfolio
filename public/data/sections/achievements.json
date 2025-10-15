@@ -1,0 +1,93 @@
+{
+  "locales": {
+    "en": {
+      "title": "Career <span class='text-primary'>Achievements</span>",
+      "description": "My certifications and awards."
+    },
+    "sv": {
+      "title": "Karriär<span class='text-primary'>prestationer</span>",
+      "description": "Mina certifikat och utmärkelser."
+    },
+
+    "es": {
+      "title": "Logros <span class='text-primary'>Profesionales</span>",
+      "description": "Mi trayectoria como diseñador de UX ha estado marcada por una dedicación inquebrantable al aprendizaje y mejora de habilidades, junto con una participación entusiasta en eventos de diseño. Como resultado, he recopilado una lista de premios y certificaciones notables:"
+    },
+
+    "fr": {
+      "title": "Réalisations <span class='text-primary'>Professionnelles</span>",
+      "description": "Mon parcours en tant que concepteur UX a été marqué par une dédication inébranlable à l'apprentissage et à l'amélioration des compétences, ainsi que par une participation enthousiaste à des événements de conception. En conséquence, j'ai dressé une liste de récompenses et de certifications remarquables:"
+    },
+
+    "zh": {
+      "title": "职业<span class='text-primary'>成就</span>",
+      "description": "作为一名UX设计师，我的旅程充满了对学习和技能提升的坚定执着，以及对设计活动的热情参与。因此，我汇总了一份显著奖项和认证的列表："
+    }
+  },
+
+  "subcategories": [
+    {
+      "id": "awards",
+      "faIcon": "fa-solid fa-trophy",
+      "locales": {
+        "en": { "title": "Awards", "buttonLabel": "More Info" },
+        "es": { "title": "Premios", "buttonLabel": "Más Información" },
+        "fr": { "title": "Prix", "buttonLabel": "Plus d'Infos" },
+        "zh": { "title": "奖项", "buttonLabel": "了解更多" }
+      }
+    },
+
+    {
+      "id": "certifications",
+      "faIcon": "fa-solid fa-award",
+      "locales": {
+        "en": {
+          "title": "Certifications",
+          "buttonLabel": "View Certification"
+        },
+        "es": {
+          "title": "Certificaciones",
+          "buttonLabel": "Ver Certificación"
+        },
+        "fr": {
+          "title": "Certifications",
+          "buttonLabel": "Voir la Certification"
+        },
+        "zh": { "title": "获得的证书", "buttonLabel": "查看证书" }
+      }
+    }
+  ],
+
+  "items": {
+    "awards": [
+      {
+        "id": "awards_placeholder",
+        "place": "@link{places.unknown}",
+        "date": "2025/01",
+        "href": null,
+        "locales": {
+          "en": { "title": "—", "description": "Nothing here yet to see :(" },
+          "sv": { "title": "—", "description": "Inget att visa här ännu :(" }
+        }
+      }
+    ],
+    "certifications": [
+      {
+        "id": "presto_truck_ab_d1",
+        "place": "@link{places.presto}",
+        "date": "2025/09",
+        "href": "https://dl-certify.presto.se/participant/d3045e4077e4a803d762db8c580ca29f34a5826ac99e605e41cd3e9af47be0d4ac40725f029e008e6e94e9b663d0c0a947adcccd7745031393c3eaf1f15e7571q_sVLDHnjVpaP0SkMBkiiW9O8AfNeMdQQ0q2R7C3D_g-",
+        "locales": {
+          "en": {
+            "title": "Truck A-B + D1 Certification",
+            "description": "One-day practical training completed; recommended validity 5 years. Approved: 2025-09-26."
+          },
+          "sv": {
+            "title": "Truckutbildning A-B + D1",
+            "description": "En dags praktisk utbildning; rekommenderad giltighetstid 5 år. Godkänd: 2025-09-26."
+          }
+        }
+      }
+    ]
+  }
+}

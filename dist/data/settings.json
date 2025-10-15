@@ -1,0 +1,20 @@
+{
+    "supportedLanguages": [
+        {
+            "name": "English",
+            "id": "en",
+            "flagUrl": "images/flags/en.png",
+            "default": true
+        },
+           {
+            "name": "Swedish",
+            "id": "sv",
+            "flagUrl": "images/flags/sv.png",
+            "default": true
+        }
+    ],
+
+    "preloaderEnabled": true,
+    "contactFormEnabled": true,
+    "sidebarShrinkingEnabled": false
+}

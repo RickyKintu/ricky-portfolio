@@ -6,7 +6,7 @@
     },
     "sv": {
       "title": "Min <span class='text-primary'>Portfölj</span>",
-      "description": "Utforska ett urval av mina senaste projekt och kreativa arbeten. Fler finns på <a class='light' href='https://github.com/RickyKintu' target='_blank' rel='noopener noreferrer'>GitHub</a>."
+      "description": "Utforska ett urval av mina senaste projekt och kreativa arbeten. Fler finns på GitHub."
     },
     "es": {
       "title": "Mi <span class='text-primary'>Portafolio</span>",
@@ -21,40 +21,79 @@
       "description": "浏览我最近的一些项目和创意作品。"
     }
   },
-
   "subcategories": [
     {
       "id": "productivity",
       "locales": {
-        "en": { "title": "Productivity" },
-        "sv": { "title": "Produktivitet" },
-        "es": { "title": "Productividad" },
-        "fr": { "title": "Productivité" },
-        "zh": { "title": "生产力" }
+        "en": {
+          "title": "Productivity"
+        },
+        "sv": {
+          "title": "Produktivitet"
+        },
+        "es": {
+          "title": "Productividad"
+        },
+        "fr": {
+          "title": "Productivité"
+        },
+        "zh": {
+          "title": "生产力"
+        }
+      }
+    },
+    {
+      "id": "websites",
+      "locales": {
+        "en": {
+          "title": "Websites"
+        },
+        "sv": {
+          "title": "Webbplatser"
+        }
       }
     },
     {
       "id": "utilities",
       "locales": {
-        "en": { "title": "Utilities" },
-        "sv": { "title": "Verktyg" },
-        "es": { "title": "Utilidades" },
-        "fr": { "title": "Utilitaires" },
-        "zh": { "title": "工具" }
+        "en": {
+          "title": "Utilities"
+        },
+        "sv": {
+          "title": "Verktyg"
+        },
+        "es": {
+          "title": "Utilidades"
+        },
+        "fr": {
+          "title": "Utilitaires"
+        },
+        "zh": {
+          "title": "工具"
+        }
       }
     },
     {
       "id": "social",
       "locales": {
-        "en": { "title": "Social" },
-        "sv": { "title": "Socialt" },
-        "es": { "title": "Social" },
-        "fr": { "title": "Social" },
-        "zh": { "title": "社交" }
+        "en": {
+          "title": "Social"
+        },
+        "sv": {
+          "title": "Socialt"
+        },
+        "es": {
+          "title": "Social"
+        },
+        "fr": {
+          "title": "Social"
+        },
+        "zh": {
+          "title": "社交"
+        }
       }
     }
   ],
-
   "items": {
     "productivity": [
       {
@@ -121,9 +160,141 @@
         }
       }
     ],
-
+    "websites": [
+      {
+        "id": "supersubbetting",
+        "title": "SuperSubBetting.com",
+        "logoUrl": "images/portfolio/supersubbetting-logo.png",
+        "links": [
+          {
+            "faIcon": "fas fa-laptop",
+            "href": "https://supersubbetting.com",
+            "id": "Website"
+          }
+        ],
+        "locales": {
+          "en": {
+            "description": "<b>SuperSubBetting.com</b> is a betting guide and comparison platform focused on Super Sub, Sub On Play On, Impact Sub, Safe Sub, and other substitution-protected player prop markets. The site compares bookmakers, explains how bet protection works, publishes football betting tips and news, and presents responsible-gambling information for adult users. The logo uses a blue two-arrow substitution mark that reflects the core product idea: a bet continuing when a player is replaced.",
+            "tags": [
+              "Next.js",
+              "SEO",
+              "Content Platform",
+              "Affiliate Marketing",
+              "Sports Betting",
+              "Comparison Site",
+              "Structured Data",
+              "Responsible Gambling",
+              "Web App"
+            ]
+          },
+          "sv": {
+            "description": "<b>SuperSubBetting.com</b> är en guide- och jämförelsesajt med fokus på Super Sub, Sub On Play On, Impact Sub, Safe Sub och andra spelmarknader där spelarbyten skyddar spelkupongen. Sajten jämför spelbolag, förklarar hur bet protection fungerar, publicerar fotbollstips och nyheter samt visar information om ansvarsfullt spelande för vuxna användare. Logotypen använder en blå tvåpils-symbol som kopplar till grundidén: att spelet fortsätter när en spelare byts ut.",
+            "tags": [
+              "Next.js",
+              "SEO",
+              "Innehållsplattform",
+              "Affiliate-marknadsföring",
+              "Sportbetting",
+              "Jämförelsesajt",
+              "Strukturerad data",
+              "Ansvarsfullt spelande",
+              "Webbapp"
+            ]
+          }
+        }
+      },
+      {
+        "id": "toplistan",
+        "title": "Toplistan.se",
+        "logoUrl": "images/portfolio/toplistan-logo.svg",
+        "links": [
+          {
+            "faIcon": "fas fa-laptop",
+            "href": "https://www.toplistan.se",
+            "id": "Website"
+          }
+        ],
+        "locales": {
+          "en": {
+            "description": "<b>Toplistan.se</b> is a Swedish comparison hub for casinos, betting sites, VPN services, and web hosting. It organizes ranked lists around licensing, pricing, features, payment methods, terms, privacy, uptime, and Swedish-market relevance, with category pages and service profiles for quick decision-making. The logo is a blue rounded-square chart icon, designed to communicate ranked lists and comparison data at a glance.",
+            "tags": [
+              "Next.js",
+              "SEO",
+              "Swedish Market",
+              "Comparison Site",
+              "Affiliate Marketing",
+              "Casino",
+              "Betting",
+              "VPN",
+              "Web Hosting",
+              "Structured Data"
+            ]
+          },
+          "sv": {
+            "description": "<b>Toplistan.se</b> är en svensk jämförelsehub för casinon, bettingsidor, VPN-tjänster och webbhotell. Sajten bygger topplistor kring licens, pris, funktioner, betalmetoder, villkor, integritet, driftdata och relevans för den svenska marknaden, med kategorisidor och tjänsteprofiler för snabba beslut. Logotypen är en blå rundad ikon med staplar som signalerar rankning, topplistor och jämförelsedata.",
+            "tags": [
+              "Next.js",
+              "SEO",
+              "Svenska marknaden",
+              "Jämförelsesajt",
+              "Affiliate-marknadsföring",
+              "Casino",
+              "Betting",
+              "VPN",
+              "Webbhotell",
+              "Strukturerad data"
+            ]
+          }
+        }
+      },
+      {
+        "id": "skoradar",
+        "title": "Skoradar.se",
+        "logoUrl": "images/portfolio/skoradar-logo.png",
+        "links": [
+          {
+            "faIcon": "fas fa-laptop",
+            "href": "https://www.skoradar.se",
+            "id": "Website"
+          }
+        ],
+        "locales": {
+          "en": {
+            "description": "<b>Skoradar.se</b> is a Swedish shoe-deals and price-comparison platform for sneakers, running shoes, football boots, size-specific finds, price alerts, social sharing, and affiliate revenue. Built with Next.js App Router, TypeScript, Tailwind CSS, Prisma, PostgreSQL, and Awin product feeds, the site combines live product data with category pages, product pages, deal pages, SEO landing pages, wishlist flows, click tracking, and dynamic Open Graph images.",
+            "tags": [
+              "Next.js",
+              "TypeScript",
+              "Tailwind CSS",
+              "Prisma",
+              "PostgreSQL",
+              "Awin API",
+              "SEO",
+              "Price Comparison",
+              "Affiliate Marketing",
+              "E-commerce",
+              "Web App"
+            ]
+          },
+          "sv": {
+            "description": "<b>Skoradar.se</b> är en svensk skofynds- och prisjämförelseplattform för sneakers, löparskor, fotbollsskor, storleksspecifika fynd, prisbevakning, social delning och affiliateintäkter. Byggd med Next.js App Router, TypeScript, Tailwind CSS, Prisma, PostgreSQL och Awin-produktflöden kombinerar sajten live produktdata med kategorisidor, produktsidor, fyndsidor, SEO-landningssidor, önskelista, klickspårning och dynamiska Open Graph-bilder.",
+            "tags": [
+              "Next.js",
+              "TypeScript",
+              "Tailwind CSS",
+              "Prisma",
+              "PostgreSQL",
+              "Awin API",
+              "SEO",
+              "Prisjämförelse",
+              "Affiliate-marknadsföring",
+              "E-handel",
+              "Webbapp"
+            ]
+          }
+        }
+      }
+    ],
     "utilities": [],
-
     "social": []
   }
 }

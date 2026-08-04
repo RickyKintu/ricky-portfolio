@@ -6,6 +6,7 @@ import { useConstants } from "./constants.js";
 const constants = useConstants();
 const language = useLanguage();
 const utils = useUtils();
+const JSON_VERSION = __BUILD_ID__;
 
 /**
  * @type {Object}
@@ -161,8 +162,19 @@ export function useData() {
    * @private
    */
   const _loadJson = async (path) => {
-    const request = await fetch(path);
+    const request = await fetch(_withJsonVersion(path));
     return request.json();
+  };
+
+  /**
+   * @param {String} path
+   * @return {String}
+   * @private
+   */
+  const _withJsonVersion = (path) => {
+    if (!path.startsWith(constants.BASE_PATH)) return path;
+    const separator = path.includes("?") ? "&" : "?";
+    return `${path}${separator}v=${JSON_VERSION}`;
   };
 
   /**

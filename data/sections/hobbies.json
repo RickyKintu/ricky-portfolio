@@ -82,7 +82,7 @@
       {
         "imageIconUrl": null,
         "faIcon": "fas fa-tasks",
-        "value": 26,
+        "value": 36,
         "locales": {
           "en": {
             "title": "My Projects",
@@ -194,7 +194,7 @@
       {
         "imageIconUrl": null,
         "faIcon": "fas fa-utensils",
-        "value": 19,
+        "value": 10,
         "locales": {
           "en": {
             "title": "Cooking",

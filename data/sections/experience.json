@@ -80,7 +80,7 @@
     {
       "id": "exp_snabbgross",
       "place": "@link{places.snabbgross}",
-      "period": ["2024/01", "now"],
+      "period": ["2025/09", "ongoing"],
       "locales": {
         "sv": {
           "title": "Butiksmedarbetare (Deltid)",

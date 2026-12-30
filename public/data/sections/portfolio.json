@@ -23,6 +23,17 @@
   },
   "subcategories": [
     {
+      "id": "games",
+      "locales": {
+        "en": {
+          "title": "Games"
+        },
+        "sv": {
+          "title": "Spel"
+        }
+      }
+    },
+    {
       "id": "productivity",
       "locales": {
         "en": {
@@ -50,46 +61,6 @@
         },
         "sv": {
           "title": "Webbplatser"
-        }
-      }
-    },
-    {
-      "id": "utilities",
-      "locales": {
-        "en": {
-          "title": "Utilities"
-        },
-        "sv": {
-          "title": "Verktyg"
-        },
-        "es": {
-          "title": "Utilidades"
-        },
-        "fr": {
-          "title": "Utilitaires"
-        },
-        "zh": {
-          "title": "工具"
-        }
-      }
-    },
-    {
-      "id": "social",
-      "locales": {
-        "en": {
-          "title": "Social"
-        },
-        "sv": {
-          "title": "Socialt"
-        },
-        "es": {
-          "title": "Social"
-        },
-        "fr": {
-          "title": "Social"
-        },
-        "zh": {
-          "title": "社交"
         }
       }
     }
@@ -162,19 +133,81 @@
     ],
     "websites": [
       {
-        "id": "supersubbetting",
-        "title": "SuperSubBetting.com",
-        "logoUrl": "images/portfolio/supersubbetting-logo.png",
+        "id": "rkigaming",
+        "title": "RKiGaming",
+        "logoUrl": "images/portfolio/rkigaming.webp",
         "links": [
           {
             "faIcon": "fas fa-laptop",
-            "href": "https://supersubbetting.com",
+            "href": "https://rkigaming.com/",
             "id": "Website"
           }
         ],
         "locales": {
           "en": {
-            "description": "<b>SuperSubBetting.com</b> is a betting guide and comparison platform focused on Super Sub, Sub On Play On, Impact Sub, Safe Sub, and other substitution-protected player prop markets. The site compares bookmakers, explains how bet protection works, publishes football betting tips and news, and presents responsible-gambling information for adult users. The logo uses a blue two-arrow substitution mark that reflects the core product idea: a bet continuing when a player is replaced.",
+            "description": "The company website brings game development and sports media together with an animated game gallery, responsive layouts and playable demos.",
+            "tags": [
+              "React",
+              "TypeScript",
+              "Vite",
+              "Vercel"
+            ]
+          },
+          "sv": {
+            "description": "Företagssajten samlar spelutveckling och sportmedia i ett animerat spelgalleri med responsiv design och spelbara demos.",
+            "tags": [
+              "React",
+              "TypeScript",
+              "Vite",
+              "Vercel"
+            ]
+          }
+        }
+      },
+      {
+        "id": "media",
+        "title": "RKiGaming Media",
+        "logoUrl": "images/portfolio/media.webp",
+        "links": [
+          {
+            "faIcon": "fas fa-laptop",
+            "href": "https://rkigaming.com/media",
+            "id": "Website"
+          }
+        ],
+        "locales": {
+          "en": {
+            "description": "A directory of five sports media brands covering football data, player alerts and bookmaker comparisons.",
+            "tags": [
+              "React",
+              "TypeScript",
+              "Vite"
+            ]
+          },
+          "sv": {
+            "description": "En översikt över fem varumärken inom sportmedia med fotbollsdata, spelarnotiser och jämförelser av spelbolag.",
+            "tags": [
+              "React",
+              "TypeScript",
+              "Vite"
+            ]
+          }
+        }
+      },
+      {
+        "id": "supersubbetting",
+        "title": "SuperSubBetting",
+        "logoUrl": "images/portfolio/super.webp",
+        "links": [
+          {
+            "faIcon": "fas fa-laptop",
+            "href": "https://subbetting.com/",
+            "id": "Website"
+          }
+        ],
+        "locales": {
+          "en": {
+            "description": "A football betting comparison site focused on substitutions. It explains the differences between bookmaker rules, player markets and settlement by country.",
             "tags": [
               "Next.js",
               "SEO",
@@ -188,7 +221,7 @@
             ]
           },
           "sv": {
-            "description": "<b>SuperSubBetting.com</b> är en guide- och jämförelsesajt med fokus på Super Sub, Sub On Play On, Impact Sub, Safe Sub och andra spelmarknader där spelarbyten skyddar spelkupongen. Sajten jämför spelbolag, förklarar hur bet protection fungerar, publicerar fotbollstips och nyheter samt visar information om ansvarsfullt spelande för vuxna användare. Logotypen använder en blå tvåpils-symbol som kopplar till grundidén: att spelet fortsätter när en spelare byts ut.",
+            "description": "En jämförelsesajt för fotbollsspel med fokus på spelarbyten. Här går det att jämföra spelbolagens regler för spelarspel och se vad som gäller i olika länder.",
             "tags": [
               "Next.js",
               "SEO",
@@ -204,45 +237,139 @@
         }
       },
       {
-        "id": "toplistan",
-        "title": "Toplistan.se",
-        "logoUrl": "images/portfolio/toplistan-logo.svg",
+        "id": "speltorsken",
+        "title": "Speltorsken",
+        "logoUrl": "images/portfolio/speltorsken.webp",
         "links": [
           {
             "faIcon": "fas fa-laptop",
-            "href": "https://www.toplistan.se",
+            "href": "https://speltorsken.se/se/",
             "id": "Website"
           }
         ],
         "locales": {
           "en": {
-            "description": "<b>Toplistan.se</b> is a Swedish comparison hub for casinos, betting sites, VPN services, and web hosting. It organizes ranked lists around licensing, pricing, features, payment methods, terms, privacy, uptime, and Swedish-market relevance, with category pages and service profiles for quick decision-making. The logo is a blue rounded-square chart icon, designed to communicate ranked lists and comparison data at a glance.",
+            "description": "A Swedish comparison site with guides to sportsbooks, casinos and their terms.",
             "tags": [
-              "Next.js",
               "SEO",
-              "Swedish Market",
-              "Comparison Site",
-              "Affiliate Marketing",
-              "Casino",
-              "Betting",
-              "VPN",
-              "Web Hosting",
-              "Structured Data"
+              "Affiliate marketing"
             ]
           },
           "sv": {
-            "description": "<b>Toplistan.se</b> är en svensk jämförelsehub för casinon, bettingsidor, VPN-tjänster och webbhotell. Sajten bygger topplistor kring licens, pris, funktioner, betalmetoder, villkor, integritet, driftdata och relevans för den svenska marknaden, med kategorisidor och tjänsteprofiler för snabba beslut. Logotypen är en blå rundad ikon med staplar som signalerar rankning, topplistor och jämförelsedata.",
+            "description": "En svensk jämförelsesajt med guider till spelbolag, casinon och deras villkor.",
             "tags": [
-              "Next.js",
               "SEO",
-              "Svenska marknaden",
-              "Jämförelsesajt",
-              "Affiliate-marknadsföring",
-              "Casino",
-              "Betting",
-              "VPN",
-              "Webbhotell",
-              "Strukturerad data"
+              "Affiliate marketing"
+            ]
+          }
+        }
+      },
+      {
+        "id": "sub",
+        "title": "SubBetting",
+        "logoUrl": "images/portfolio/sub.webp",
+        "links": [
+          {
+            "faIcon": "fas fa-laptop",
+            "href": "https://subbetting.co.uk/",
+            "id": "Website"
+          }
+        ],
+        "locales": {
+          "en": {
+            "description": "A UK comparison site for football bettors looking up substitution rules for player markets.",
+            "tags": [
+              "Football",
+              "SEO"
+            ]
+          },
+          "sv": {
+            "description": "En brittisk jämförelsesajt som förklarar hur spelarbyten påverkar olika typer av fotbollsspel.",
+            "tags": [
+              "Football",
+              "SEO"
+            ]
+          }
+        }
+      },
+      {
+        "id": "suplente",
+        "title": "Suplente",
+        "logoUrl": "images/portfolio/suplente.webp",
+        "links": [
+          {
+            "faIcon": "fas fa-laptop",
+            "href": "https://suplente.es/",
+            "id": "Website"
+          }
+        ],
+        "locales": {
+          "en": {
+            "description": "Spanish football guides comparing how bookmakers handle player substitutions.",
+            "tags": [
+              "Football",
+              "SEO"
+            ]
+          },
+          "sv": {
+            "description": "Spanska fotbollsguider som jämför hur spelbolag hanterar spelarbyten.",
+            "tags": [
+              "Football",
+              "SEO"
+            ]
+          }
+        }
+      },
+      {
+        "id": "footy",
+        "title": "FootyPing",
+        "logoUrl": "images/portfolio/footy.webp",
+        "links": [
+          {
+            "faIcon": "fas fa-laptop",
+            "href": "https://footyping.com/",
+            "id": "Website"
+          }
+        ],
+        "locales": {
+          "en": {
+            "description": "A football app for match schedules, player form and live alerts.",
+            "tags": [
+              "Football",
+              "Web app"
+            ]
+          },
+          "sv": {
+            "description": "En fotbollsapp för spelscheman, spelarform och notiser i realtid.",
+            "tags": [
+              "Football",
+              "Web app"
+            ]
+          }
+        }
+      },
+      {
+        "id": "furrfix",
+        "title": "Furrfix",
+        "logoUrl": "images/portfolio/furrfix.webp",
+        "links": [
+          {
+            "faIcon": "fas fa-laptop",
+            "href": "https://furrfix.se/",
+            "id": "Website"
+          }
+        ],
+        "locales": {
+          "en": {
+            "description": "A Swedish online store for a reusable pet hair remover, with product photography and a shopping flow.",
+            "tags": [
+              "E-commerce"
+            ]
+          },
+          "sv": {
+            "description": "En svensk webbutik för en återanvändbar pälsborttagare med produktbilder och köpflöde.",
+            "tags": [
+              "E-commerce"
             ]
           }
         }
@@ -254,7 +381,7 @@
         "links": [
           {
             "faIcon": "fas fa-laptop",
-            "href": "https://www.skoradar.se",
+            "href": "https://skoradar.se/",
             "id": "Website"
           }
         ],
@@ -294,7 +421,154 @@
         }
       }
     ],
-    "utilities": [],
-    "social": []
+    "games": [
+      {
+        "id": "studios",
+        "title": "RKiGaming Studios",
+        "logoUrl": "images/portfolio/studios.webp",
+        "links": [
+          {
+            "faIcon": "fas fa-laptop",
+            "href": "https://rkigaming.com/studio",
+            "id": "Website"
+          }
+        ],
+        "locales": {
+          "en": {
+            "description": "An independent studio showcase with playable browser games, game rules, interactive previews and a publishing brief.",
+            "tags": [
+              "React",
+              "TypeScript",
+              "Vite"
+            ]
+          },
+          "sv": {
+            "description": "En oberoende spelstudio med spelbara webbdemos, spelregler, interaktiva förhandsvisningar och material för utgivare.",
+            "tags": [
+              "React",
+              "TypeScript",
+              "Vite"
+            ]
+          }
+        }
+      },
+      {
+        "id": "neon",
+        "title": "Neon Outlaws",
+        "logoUrl": "images/portfolio/neon.webp",
+        "links": [
+          {
+            "faIcon": "fas fa-laptop",
+            "href": "https://rkigaming.com/games/neon",
+            "id": "Website"
+          },
+          {
+            "faIcon": "fas fa-gamepad",
+            "href": "https://rkigaming.com/play/neon",
+            "id": "Demo"
+          }
+        ],
+        "locales": {
+          "en": {
+            "description": "A cyberpunk slot demo with cascading clusters. Collecting power cores unlocks a multiplier for the next free spin, displayed on the spin button. Virtual credits only.",
+            "tags": [
+              "React",
+              "TypeScript",
+              "Vite",
+              "HTML5 Canvas",
+              "Web Audio"
+            ]
+          },
+          "sv": {
+            "description": "Ett cyberpunkspel med fallande symboler och klustervinster. Samla energikärnor för att låsa upp en multiplikator som visas på knappen inför nästa gratissnurr. Enbart virtuella krediter.",
+            "tags": [
+              "React",
+              "TypeScript",
+              "Vite",
+              "HTML5 Canvas",
+              "Web Audio"
+            ]
+          }
+        }
+      },
+      {
+        "id": "serengeti",
+        "title": "Crown of the Serengeti",
+        "logoUrl": "images/portfolio/serengeti.webp",
+        "links": [
+          {
+            "faIcon": "fas fa-laptop",
+            "href": "https://rkigaming.com/games/serengeti",
+            "id": "Website"
+          },
+          {
+            "faIcon": "fas fa-gamepad",
+            "href": "https://rkigaming.com/play/serengeti",
+            "id": "Demo"
+          }
+        ],
+        "locales": {
+          "en": {
+            "description": "A savannah adventure with expanding wilds, a Royal Sanctuary bonus and a virtual-credit demo.",
+            "tags": [
+              "React",
+              "TypeScript",
+              "Vite",
+              "HTML5 Canvas",
+              "Web Audio"
+            ]
+          },
+          "sv": {
+            "description": "Ett äventyr på savannen med expanderande wildsymboler och bonusläget Royal Sanctuary. Demot använder virtuella krediter.",
+            "tags": [
+              "React",
+              "TypeScript",
+              "Vite",
+              "HTML5 Canvas",
+              "Web Audio"
+            ]
+          }
+        }
+      },
+      {
+        "id": "abyss",
+        "title": "Kingdom of the Abyss",
+        "logoUrl": "images/portfolio/abyss.webp",
+        "links": [
+          {
+            "faIcon": "fas fa-laptop",
+            "href": "https://rkigaming.com/games/abyss",
+            "id": "Website"
+          },
+          {
+            "faIcon": "fas fa-gamepad",
+            "href": "https://rkigaming.com/play/abyss",
+            "id": "Demo"
+          }
+        ],
+        "locales": {
+          "en": {
+            "description": "An underwater slot demo with treasure multipliers, a Sunken Vault bonus and virtual credits.",
+            "tags": [
+              "React",
+              "TypeScript",
+              "Vite",
+              "HTML5 Canvas",
+              "Web Audio"
+            ]
+          },
+          "sv": {
+            "description": "Ett undervattensspel med skattkistor, multiplikatorer och bonusläget Sunken Vault. Demot använder virtuella krediter.",
+            "tags": [
+              "React",
+              "TypeScript",
+              "Vite",
+              "HTML5 Canvas",
+              "Web Audio"
+            ]
+          }
+        }
+      }
+    ]
   }
 }
